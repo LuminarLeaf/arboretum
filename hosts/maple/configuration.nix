@@ -61,6 +61,7 @@
   };
 
   nixpkgs.config.allowUnfree = true;
+  nixpkgs.overlays = [inputs.nix-cachyos-kernel.overlays.pinned];
 
   # Bootloader
   boot = {
@@ -75,6 +76,8 @@
       };
     };
     # kernelPackages = pkgs.linuxPackages_xanmod;
+    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-x86_64-v4;
+    zfs.package = config.boot.kernelPackages.zfs_cachyos;
   };
 
   networking = {
@@ -195,7 +198,7 @@
         waydroid = false;
       };
 
-      boot.kernelPackages = lib.mkForce pkgs.linuxPackages;
+      # boot.kernelPackages = lib.mkForce pkgs.linuxPackages;
       services = {
         printing.enable = lib.mkForce false;
         openssh.enable = lib.mkForce false;
