@@ -30,6 +30,7 @@
       corefonts
       vista-fonts
 
+      _0xproto
       creep
       departure-mono
       iosevka-bin
