@@ -136,7 +136,10 @@
       wget
       xz
     ]
-    ++ [inputs.helium.packages.x86_64-linux.default];
+    ++ [
+      inputs.helium.packages.x86_64-linux.default
+      inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.nixCats
+    ];
 
   environment.shells = with pkgs; [bash zsh];
   system = {
@@ -147,11 +150,6 @@
   programs = {
     zsh.enable = true;
     fish.enable = true;
-    neovim = {
-      enable = true;
-      package = inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.nixCats;
-      defaultEditor = true;
-    };
     nh = {
       enable = true;
       flake = "/etc/nixos";

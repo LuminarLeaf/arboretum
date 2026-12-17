@@ -21,7 +21,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nixCats.url = "github:BirdeeHub/nixCats-nvim";
+    nixCats.url = "github:LuminarLeaf/nixCats-nvim";
 
     catppuccin = {
       url = "github:catppuccin/nix";
