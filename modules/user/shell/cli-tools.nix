@@ -7,10 +7,12 @@
     dust
     dysk
     fx
+    hydra-check
     hyperfine
     jq
     killall
     ripgrep
+    s-tui
     yq-go
 
     yt-dlp
