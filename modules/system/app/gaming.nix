@@ -26,7 +26,8 @@
 
     # heroic
 
-    (bottles.override {removeWarningPopup = true;})
+    # TODO: reenable on next nixpkgs update
+    # (bottles.override {removeWarningPopup = true;})
   ];
 
   environment.sessionVariables = {
