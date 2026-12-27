@@ -60,7 +60,7 @@
         superhtml
         statix
         stylua
-        taplo
+        tombi
         tree-sitter
         vale
         vscode-js-debug

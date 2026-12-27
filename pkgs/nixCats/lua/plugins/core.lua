@@ -17,6 +17,9 @@ return {
           prefix = 'icons',
         },
       },
+      servers = {
+        tombi = {},
+      },
     },
   },
   {
